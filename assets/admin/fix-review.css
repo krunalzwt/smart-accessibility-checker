@@ -1,0 +1,172 @@
+/**
+ * Smart Accessibility Checker — Fix Review Styles
+ * Styles for the editable suggestion fields and Apply button within violation detail rows.
+ */
+
+/* ── Fix Section Container ────────────────────────────────────────────────── */
+.sac-fix-section {
+	margin-top: 14px;
+	padding-top: 14px;
+	border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.sac-fix-section-title {
+	font-size: 0.75rem;
+	font-weight: 600;
+	color: #94a3b8;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	margin: 0 0 10px 0;
+}
+
+/* ── Confidence Badges ────────────────────────────────────────────────────── */
+.sac-fix-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	font-size: 0.72rem;
+	font-weight: 700;
+	border-radius: 100px;
+	padding: 3px 10px;
+	margin-bottom: 10px;
+}
+
+.sac-fix-badge-suggested {
+	background: rgba(16, 185, 129, 0.15);
+	color: #34d399;
+	border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.sac-fix-badge-draft {
+	background: rgba(251, 191, 36, 0.12);
+	color: #fbbf24;
+	border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.sac-fix-badge-not-editable {
+	background: rgba(100, 116, 139, 0.1);
+	color: #94a3b8;
+	border: 1px solid rgba(100, 116, 139, 0.2);
+}
+
+/* ── Suggestion Input Row ─────────────────────────────────────────────────── */
+.sac-fix-input-row {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+}
+
+.sac-fix-textarea {
+	flex: 1;
+	background: rgba(255, 255, 255, 0.05);
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	border-radius: 8px;
+	color: #e2e8f0;
+	font-family: 'Outfit', sans-serif;
+	font-size: 0.85rem;
+	padding: 8px 12px;
+	resize: vertical;
+	min-height: 36px;
+	max-height: 120px;
+	transition: border-color 0.2s;
+	box-sizing: border-box;
+}
+
+.sac-fix-textarea:focus {
+	outline: none;
+	border-color: rgba(79, 70, 229, 0.6);
+	background: rgba(255, 255, 255, 0.08);
+}
+
+.sac-fix-textarea::placeholder {
+	color: #475569;
+	font-style: italic;
+}
+
+/* ── Apply Button ─────────────────────────────────────────────────────────── */
+.sac-btn-apply {
+	background: #059669;
+	border: none;
+	color: #ffffff;
+	border-radius: 8px;
+	padding: 8px 16px;
+	font-family: 'Outfit', sans-serif;
+	font-size: 0.82rem;
+	font-weight: 600;
+	cursor: pointer;
+	white-space: nowrap;
+	transition: background 0.2s, transform 0.15s, opacity 0.2s;
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+}
+
+.sac-btn-apply:hover:not(:disabled) {
+	background: #10b981;
+	transform: translateY(-1px);
+}
+
+.sac-btn-apply:active:not(:disabled) {
+	transform: translateY(0);
+}
+
+.sac-btn-apply:disabled {
+	background: rgba(5, 150, 105, 0.3);
+	color: rgba(255, 255, 255, 0.5);
+	cursor: not-allowed;
+}
+
+.sac-btn-apply.sac-apply-loading {
+	opacity: 0.7;
+	pointer-events: none;
+}
+
+/* ── Not Editable Note ────────────────────────────────────────────────────── */
+.sac-fix-not-editable-note {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	font-size: 0.82rem;
+	color: #64748b;
+	background: rgba(100, 116, 139, 0.07);
+	border-radius: 6px;
+	padding: 8px 12px;
+	border: 1px solid rgba(100, 116, 139, 0.12);
+	line-height: 1.4;
+}
+
+/* ── Applied Status ───────────────────────────────────────────────────────── */
+.sac-fix-applied-status {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: #34d399;
+	padding: 6px 0;
+}
+
+.sac-fix-applied-status .sac-rescan-link {
+	color: #818cf8;
+	font-weight: 600;
+	font-size: 0.8rem;
+	text-decoration: none;
+	margin-left: 4px;
+	transition: color 0.2s;
+}
+
+.sac-fix-applied-status .sac-rescan-link:hover {
+	color: #a5b4fc;
+	text-decoration: underline;
+}
+
+/* ── Error Message ────────────────────────────────────────────────────────── */
+.sac-fix-error {
+	font-size: 0.82rem;
+	color: #f87171;
+	margin-top: 8px;
+	padding: 6px 10px;
+	background: rgba(239, 68, 68, 0.08);
+	border: 1px solid rgba(239, 68, 68, 0.2);
+	border-radius: 6px;
+}
